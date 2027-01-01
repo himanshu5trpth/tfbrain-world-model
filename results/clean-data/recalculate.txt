@@ -1,0 +1,163 @@
+"""Python 3.9+ standard library. Run python recalculate.txt. No model, network or GPU."""
+import json, itertools, math, statistics as st
+from pathlib import Path
+from collections import Counter, defaultdict
+from math import log, exp
+from statistics import mean
+R=json.loads(Path(__file__).with_name('results.json').read_text(encoding='utf8'))
+M=R['main']
+W=sorted(set(m['args']['world'] for m in M))
+groups={w:[r for r in M if r['args']['world']==w] for w in W}
+assert len(W)==11 and all(sorted(m['args']['seed'] for m in g)==list(range(100,110)) for g in groups.values())
+Q,N='tfbrain','neural'
+def exact(x):
+ return mean(abs(sum(a*b for a,b in zip(s,x)))>=abs(sum(x))-1e-12 for s in itertools.product([-1,1],repeat=len(x)))
+def lograt(m,s,f='mean'):
+ return log(m[Q][s][f]/m[N][s][f])
+def ratio(g,s,f='mean'):
+ return log(mean(m[Q][s][f] for m in g)/mean(m[N][s][f] for m in g))
+def pct(d):return 100*(1-exp(mean(d)))
+def metric(s,f='mean'):return [ratio(groups[w],s,f) for w in W]
+def wins(d):return sum(x<0 for x in d)
+def vec(x):return ' '.join('%.6g'%v for v in x)
+def family(scores):
+ p='none'
+ for name in ['split','leaf']:
+  if scores[name]<.98*scores[p]:p=name
+ return p
+changes=Counter(); moves=Counter(); margins=Counter()
+for m in M:
+ h=m['history'];assert len(h)==4
+ path=[family(x['scores']) for x in h]
+ assert path==[x['picked'] for x in h] and path[-1]==m['picked']
+ moves[path[0],path[-1]]+=1
+ changes['stable' if len(set(path))==1 else 'return' if path[0]==path[-1] else 'switch']+=1
+ for x,k in zip(h,path):
+  scores=x['scores']
+  if scores[k]>min(scores[n] for n in ('none','split','leaf')):margins[k]+=1
+print('Selection, 440 decisions',dict(changes),dict(moves),'strictly worse score retained',dict(margins))
+for w,g in groups.items():
+ print(w,'ordinary/held equation, neural, wins',*[vec([mean(r[k][s]['mean'] for r in g) for k in (Q,N)]+[wins([lograt(r,s) for r in g])]) for s in ['same','held']])
+ if 'plan' in g[0]:
+  p=[r['plan'] for r in g]
+  print('plan',w,vec([100*mean((x[k]-x['random'])/(x['oracle']-x['random']) for x in p) for k in [Q,N]]),sum(x[Q]>x[N] for x in p))
+u,h=metric('same'),metric('held')
+d=[b-a for a,b in zip(u,h)]
+print('Seed wins ordinary, held, change',wins([lograt(m,'same') for m in M]),wins([lograt(m,'held') for m in M]),sum(lograt(m,'held')<lograt(m,'same') for m in M))
+print('Omit two min/max',*[fun(pct(x) for x in itertools.combinations(h,9)) for fun in (min,max)])
+print('Ordinary/held arithmetic means',*[mean(r[k][s]['mean'] for r in M) for s in ['same','held'] for k in (Q,N)])
+joint=[log(mean(r[Q]['error'] for r in g)/mean(r[N]['error'] for r in g)) for g in groups.values()]
+D=[metric('held',i) for i in ('e1','e10','elast')]+[h,u,joint,d]
+names=['held1','held10','held50','held','ordinary','both','change']
+T=R['anytime']
+assert len(T)==11
+def between(t,k):
+ return mean(t[s][k]['between'] for s in ('same','held') if s in t)
+for a,b in [('equation',k) for k in ('sindy_small','sindy','network','line','fuzzy','nearest')]+[('fuzzy','line')]:
+ D.append([log(between(t,a)/between(t,b)) for t in T]);names.append(a+'/'+b)
+def holm(p):
+ out=[0]*len(p);v=0
+ for j,i in enumerate(sorted(range(len(p)),key=p.__getitem__)):
+  v=min(1,max(v,(len(p)-j)*p[i]));out[i]=v
+ return out
+P=[exact(x) for x in D]
+print('contrast, reduction %, world wins, exact p, Holm7, Holm14')
+for k,x,p,a,b in zip(names,D,P,holm(P[:7])+holm(P[7:]),holm(P)):print(k,vec([pct(x),wins(x),p,a,b]))
+for k in M[0]['versions']:
+ print('substitution vs selected',k,vec([pct([log(mean(m[Q]['error'] for m in g)/mean(m['versions'][k]['error'] for m in g)) for g in groups.values()])]))
+a='L1 + GA, no tree';b='L1 alone, triple products'
+print('fixed library search',pct([log(mean(m['versions'][a]['error'] for m in g)/mean(m['versions'][b]['error'] for m in g)) for g in groups.values()]),sum(m['versions'][a]['error']<m['versions'][b]['error'] for m in M))
+C={'lotka':('x','u*x',-.1),'sir':('S','u*S',-.1),'pendulum':('w','u',.15),'rossler':('x','u',.05),'lorenz':('x','u',.2),'bumper':('v','u',.15),'friction':('v','u',.15),'deadband':('v','u',.12),'thermostat':('T','u',.08),'overflow':('a','u',.1)}
+def commands(seq):
+ ratios=[]
+ for m in seq:
+  w=m['args']['world']
+  if w in C:
+   o,k,v=C[w];ratios.append(m[Q]['equation'][o].get(k,0)/v)
+ errors=[abs(1-x) for x in ratios]
+ return len(errors),sum(x>0 for x in ratios),sum(x<=.05 for x in errors),st.median(errors)*100
+for k in ['main','few_data','single_frame']:print('command n, sign, 5%, median %',k,commands(R[k]))
+for k in ['none','split','leaf','no fuzzy']:print(k,commands(m for m in R['component'] if m['args']['version']==k))
+F={'pendulum':{'w':{'sin':.75}},'lotka':{'x':{'x':.1,'x*y':-.08},'y':{'y':-.07,'x*y':.06}},'lorenz':{'x':{'x':-.2,'y':.2},'y':{'x':.56,'x*z':-.2,'y':-.02},'z':{'x*y':.2,'z':-.02*8/3}},'rossler':{'x':{'y':-.05,'z':-.05},'y':{'x':.05,'y':.01},'z':{'1':.001,'x*z':.5,'z':-.285}},'sir':{'S':{'1':.02,'S':-.02,'S*I':-.30},'I':{'S*I':.30,'I':-.1}}}
+count=Counter();extra=Counter();acc=Counter()
+for w,outputs in F.items():
+ for m in groups[w]:
+  for o,ref in outputs.items():
+   e=m[Q]['equation'][o]
+   for k,v in ref.items():
+    x=e.get(k,0)/v; count[w,o,k]+=int(x!=0)
+    acc['expected']+=1;acc['signed']+=x>0;acc['within5']+=abs(x-1)<=.05;acc['within10']+=abs(x-1)<=.1
+   for k in e:
+    if k not in ref and 'u' not in k.split('*'):extra[w,o,k]+=1
+print('non-command',dict(acc),'extra',sum(extra.values()),len(extra))
+for j in (1,5,8,9,10):print('at least',j,'fits: reference, extra',sum(x>=j for x in count.values()),sum(x>=j for x in extra.values()))
+for cases in [('cause','fake'),('hidden',),('real',)]:
+ L=[x for m in R['causes'] if m['args']['case'] in cases for x in m['links']]
+ print('effects',cases,len(L),[(k,mean(x[k]['error'] for x in L),sum(x[k]['link']==x['true_link'] for x in L)) for k in ('equation','neural')])
+for case in ['fake','hidden']:
+ L=[x for m in R['causes'] if m['args']['case']==case for x in m['links'] if (x['changed'],x['looked_at'])==('a','b')]
+ print('false effects',case,len(L),[sum(x[k]['link'] for x in L) for k in ('equation','neural')])
+for m in R['real_rivals']:
+ a=m['args'];s={(x['args']['config']):x['score'] for x in R['real_tune'] if all(x['args'][k]==a[k] for k in ['kind','name'])}
+ assert len(s)==5 and m['picked']==min(s,key=s.get)
+for name,change in sorted({(m['args']['name'],m['args']['change']) for m in R['real']}):
+ def eligible(m):return (m['args']['name'],m['args']['change'])==(name,change)
+ for cond in ('seen','new'):
+  data={k:{m['args']['seed']:m[k][cond]['mean'] for m in R['real'] if eligible(m)} for k in [Q,N]}
+  for r in R['real_rivals']:
+   if eligible(r):data[r['args']['kind']]={x['seed']:x[cond]['mean'] for x in r['runs']}
+  assert len(data)==5 and all(sorted(v)==list(range(100,105)) for v in data.values())
+  for k,v in data.items():
+   if k==Q:continue
+   x=[data[Q][i]-v[i] for i in sorted(v)];a=mean(x);b=2.776445105*st.stdev(x)/math.sqrt(5)
+   print(name,change,cond,k,'Q other delta lower upper wins p',vec([mean(data[Q].values()),mean(v.values()),a,a-b,a+b,wins(x),exact(x)]))
+# Development schedules, paired within the earlier observation design.
+dev={k:{(m['args']['world'],m['args']['seed']):m for g in ['dev','dev_early'] for m in R[g] if m['args']['mode']==k} for k in ['after','joint','early']}
+U=sorted(dev['after']);assert len(U)==30 and all(sorted(d)==U for d in dev.values())
+assert all(len(set(d[i]['params'] for d in dev.values()))==1 for i in U)
+for k,g in dev.items():
+ print(k,Counter(tuple(x['share'] for x in m['history']) for m in g.values()),'training time',st.median(m['train_s'] for m in g.values()))
+for a,b in [('joint','after'),('early','after'),('early','joint')]:
+ for q in ['score','error','same','held']:
+  def read(m):
+   if q=='score':return m['history'][-1]['scores'][m['picked']]
+   if q=='error':return m[Q]['error']
+   return m[Q][q]['mean']
+  V=sorted(set(i[0] for i in U))
+  def avg(k,w):return mean(read(dev[k][i]) for i in U if i[0]==w)
+  d=[log(avg(a,w)/avg(b,w)) for w in V]
+  print(a,b,q,round(pct(d),5),wins(d),sum(read(dev[a][i])<read(dev[b][i]) for i in U),[w for w,e in zip(V,d) if e>=0])
+  if q=='error' and b=='after':print('per world',[(w,round(exp(e),4)) for w,e in zip(V,d)])
+
+# Physical readings from stored coefficients, without running a simulator.
+balances=[]; encounter=[]; angle=[]; transfer=[]; zeros=[]
+for r in groups['lotka']:
+ a,b=r[Q]['equation']['x'],r[Q]['equation']['y']
+ encounter.append(-b['x*y']/a['x*y'])
+ if r[Q]['fuzzy_sets_width'] is None:
+  y=.8
+  x=-(b['y']+b.get('y*y*y',0)*y*y)/b['x*y']
+  u=-(a['x']+a['x*y']*y+a.get('x*x*x',0)*x*x)/a['u*x']
+  balances.append((x,u))
+print('Lotka gain min mean max',min(encounter),mean(encounter),max(encounter))
+print('Lotka balances n, ranges',len(balances),[(min(v),max(v)) for v in zip(*balances)])
+for r in groups['cartpole']:
+ c=r[Q]['equation']['w']
+ angle.append(math.degrees(math.atan(10/10.78)-math.atan(-c['u*cos']/c['sin'])))
+print('CartPole shortfall range',min(angle),max(angle))
+for r in groups['overflow']:
+ slopes=[]
+ for o in ['a','b']:
+  terms={k.split(']*')[1]:v for k,v in r[Q]['equation'][o].items() if k.startswith('[a>')}
+  zeros.append(-terms['1']/terms['a']);slopes.append(terms['a'])
+ transfer.append(-slopes[1]/slopes[0])
+print('Overflow average ratio and max deviation of zero',mean(transfer),max(abs(x-1) for x in zeros))
+def rem(r,k):
+ a=r[k]['held'];return (50*a['mean']-a['e1']-a['e10']-a['elast'])/47
+print('Remaining 47 steps',pct([log(mean(rem(r,Q) for r in g)/mean(rem(r,N) for r in g)) for g in groups.values()]))
+for q in ('e1','e10','elast'):
+ for s in ('same','held'):print(q,s,dict(zip(W,[round(exp(x),4) for x in metric(s,q)])))
+for k in ('equation','neural'):
+ L=[x for m in R['causes'] if m['args']['case'] in ['cause','fake'] for x in m['links']]
+ print('15 percent',k,sum((x[k]['size']>.15)==(x['true']>.15) for x in L))
+
