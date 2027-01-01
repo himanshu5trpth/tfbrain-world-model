@@ -15,6 +15,7 @@ One folder per job. `metrics.json` holds the settings (`args`) and all numbers. 
 | `pipe/combo`, `last/combos` | Combinations of difficult conditions |
 | `pipe/repair` | Finding a changed term |
 | `pipe/dev*`, `pipe/choose*`, `pipe/design.json` | Development runs and the settings chosen from them |
+| `confirm/C_forecast` | Eight symbolic and latent comparisons for the earlier single-frame model. These start from a complete observation. The separate sequence entries listed below are excluded. |
 | `confirm/M_method`, `scout/D_encoder` | Earlier version: number of labels, access to motion history |
 
 - `pipe/component`: command coefficient checks for the rule variants.
@@ -24,6 +25,6 @@ One folder per job. `metrics.json` holds the settings (`args`) and all numbers. 
 See the [figure index](../figure-data/) for exact subsets. The earlier diagnostics above are exceptions to the exclusions below.
 
 - `scout`, `confirm`, `after`, `why` and `final/repair`: other studies of the earlier version.
-- `pipe/tune`, `pipe/rivals`, `pipe/old_rivals`, `final/rivals`, `fit_map`, `scout/C_forecast` and `confirm/C_forecast`: comparisons with Transformer, LSTM and GRU. In the simulated worlds these models received repeated initial frames, so their numbers must not be used for a ranking.
+- `pipe/tune`, `pipe/rivals`, `pipe/old_rivals`, `final/rivals`, `fit_map`, `scout/C_forecast` and `confirm/C_forecast`: exclude the Transformer, LSTM, GRU and MLP sequence entries where present. These paths received repeated initial frames in the simulated tests. The exclusion does not cover the eight comparisons above.
 - `pipe/main` and `pipe/real` folders without the endings above: runs before the final settings.
 - `last/gaps`, `final/real`: not reported.
