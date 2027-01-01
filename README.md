@@ -202,4 +202,4 @@ Yes. The package accepts nine hourly steps or `--at 9h` with hourly inputs. The 
 
 ## Explore TFBrain
 
-[PyPI · install TFBrain](https://pypi.org/project/tfbrain/) · Hugging Face soil model coming soon
+[PyPI · install TFBrain](https://pypi.org/project/tfbrain/) · [Hugging Face · soil model](https://huggingface.co/himanshu5trpth/tfbrain-soil)
