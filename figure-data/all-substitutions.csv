@@ -1,0 +1,89 @@
+Variant,World,Ratio
+L1 alone,bumper,9.875414266728127
+L1 alone,cartpole,1.2434373682563415
+L1 alone,deadband,13.762243436535238
+L1 alone,friction,3.3564938770803616
+L1 alone,lorenz,1.4673775450051054
+L1 alone,lotka,1.2227679889271348
+L1 alone,overflow,8.948941297622802
+L1 alone,pendulum,3.7552948084261084
+L1 alone,rossler,1.1637387894873907
+L1 alone,sir,0.8515223157187086
+L1 alone,thermostat,2.946457131105724
+"L1 alone, triple products",bumper,6.185098730036256
+"L1 alone, triple products",cartpole,1.025056107045817
+"L1 alone, triple products",deadband,6.737585619092432
+"L1 alone, triple products",friction,3.8062998378030657
+"L1 alone, triple products",lorenz,1.4759315033138736
+"L1 alone, triple products",lotka,1.1627034274315344
+"L1 alone, triple products",overflow,3.559624306470725
+"L1 alone, triple products",pendulum,1.6871312098858726
+"L1 alone, triple products",rossler,1.1811783975269083
+"L1 alone, triple products",sir,0.8143450742172624
+"L1 alone, triple products",thermostat,2.581364082018458
+GA alone,bumper,21.777481238513317
+GA alone,cartpole,4.840488800865703
+GA alone,deadband,26.010119661752974
+GA alone,friction,6.872178455260045
+GA alone,lorenz,6.817508378444902
+GA alone,lotka,18.623053307445037
+GA alone,overflow,23.307968169236048
+GA alone,pendulum,16.07533435939107
+GA alone,rossler,8.010347244088083
+GA alone,sir,10.162595647038014
+GA alone,thermostat,6.1031755677994886
+"L1 + GA, no tree",bumper,6.029217277011164
+"L1 + GA, no tree",cartpole,1.0
+"L1 + GA, no tree",deadband,6.722649619597149
+"L1 + GA, no tree",friction,2.7461477691531595
+"L1 + GA, no tree",lorenz,1.0491797971105012
+"L1 + GA, no tree",lotka,1.030846718333418
+"L1 + GA, no tree",overflow,2.8859187421218166
+"L1 + GA, no tree",pendulum,1.0044289722983997
+"L1 + GA, no tree",rossler,1.014678419004108
+"L1 + GA, no tree",sir,0.7754313267577722
+"L1 + GA, no tree",thermostat,2.5122068404831177
+"split tree, no fuzzy",bumper,1.0
+"split tree, no fuzzy",cartpole,0.9997798935314224
+"split tree, no fuzzy",deadband,0.9766405379772387
+"split tree, no fuzzy",friction,1.0031414485846644
+"split tree, no fuzzy",lorenz,0.9983093796504698
+"split tree, no fuzzy",lotka,1.030846718333418
+"split tree, no fuzzy",overflow,0.8967964683638048
+"split tree, no fuzzy",pendulum,0.9992446089784355
+"split tree, no fuzzy",rossler,1.001763365655195
+"split tree, no fuzzy",sir,0.7707440321024273
+"split tree, no fuzzy",thermostat,1.0253476280420386
+split tree + fuzzy,bumper,1.0
+split tree + fuzzy,cartpole,0.9997798935314224
+split tree + fuzzy,deadband,1.0
+split tree + fuzzy,friction,1.0
+split tree + fuzzy,lorenz,1.0
+split tree + fuzzy,lotka,1.030846718333418
+split tree + fuzzy,overflow,1.0
+split tree + fuzzy,pendulum,0.9992446089784355
+split tree + fuzzy,rossler,0.9902737843064457
+split tree + fuzzy,sir,0.7707440321024273
+split tree + fuzzy,thermostat,1.0101369668461797
+"leaf tree, no fuzzy",bumper,4.976530945538218
+"leaf tree, no fuzzy",cartpole,1.000421951911975
+"leaf tree, no fuzzy",deadband,4.31360248522997
+"leaf tree, no fuzzy",friction,1.799499361104461
+"leaf tree, no fuzzy",lorenz,1.0367079390376608
+"leaf tree, no fuzzy",lotka,1.030846718333418
+"leaf tree, no fuzzy",overflow,5.785837581741941
+"leaf tree, no fuzzy",pendulum,0.999520776185011
+"leaf tree, no fuzzy",rossler,1.0167733567095514
+"leaf tree, no fuzzy",sir,1.0044448579197398
+"leaf tree, no fuzzy",thermostat,1.0340946491923904
+leaf tree + fuzzy,bumper,5.044273824897615
+leaf tree + fuzzy,cartpole,1.0022289065457572
+leaf tree + fuzzy,deadband,4.473657761795837
+leaf tree + fuzzy,friction,1.8006635187232782
+leaf tree + fuzzy,lorenz,1.0183922895883535
+leaf tree + fuzzy,lotka,0.9752811390216642
+leaf tree + fuzzy,overflow,5.774449762120024
+leaf tree + fuzzy,pendulum,0.9940959493631247
+leaf tree + fuzzy,rossler,0.9799289343737693
+leaf tree + fuzzy,sir,0.9938704722942132
+leaf tree + fuzzy,thermostat,1.0366257929681126

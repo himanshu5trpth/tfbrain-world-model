@@ -1,0 +1,34 @@
+{
+ "train_s": 103.8446324999677,
+ "params": 156962,
+ "encode_ms": 0.8990999776870012,
+ "probe_r2": {
+  "x": 0.9995952248573303,
+  "y": 0.9998114705085754
+ },
+ "world": {
+  "f1": 1.0,
+  "recall": 1.0,
+  "precision": 1.0,
+  "extra": 0,
+  "sign": 1.0,
+  "coef_err": 0.062048290031296915
+ },
+ "imagine": {
+  "equation": {
+   "e1": 0.020359504967927933,
+   "e10": 0.016544997692108154,
+   "elast": 0.03268364816904068,
+   "mean": 0.02103494666516781
+  }
+ },
+ "block": "D_encoder",
+ "args": {
+  "world": "lotka",
+  "seed": 2,
+  "kind": "transformer"
+ },
+ "seconds": 104.01912379264832,
+ "device": "NVIDIA GeForce RTX 5090",
+ "torch": "2.11.0+cu128"
+}

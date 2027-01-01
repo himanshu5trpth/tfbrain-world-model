@@ -1,0 +1,67 @@
+{
+ "error": {
+  "same": {
+   "e1": 1.0445808172225952,
+   "e10": 1.0339467525482178,
+   "elast": 1.0466169118881226,
+   "mean": 1.0386425256729126
+  },
+  "held": {
+   "e1": 1.066137433052063,
+   "e10": 1.017128586769104,
+   "elast": 1.1530615091323853,
+   "mean": 1.0583466291427612
+  },
+  "mean": 1.048494577407837
+ },
+ "recover_from_transformer": {
+  "line": 0.05980020761489868,
+  "feed_forward": 0.9178182482719421
+ },
+ "recover_from_named": {
+  "line": 0.005244433879852295,
+  "feed_forward": 0.03538835048675537
+ },
+ "recover_from_true_state": {
+  "line": -0.0018135309219360352,
+  "feed_forward": -0.010287761688232422
+ },
+ "read_r2": {
+  "cos": 0.009043991565704346,
+  "sin": -0.5725116729736328,
+  "w": -0.009630680084228516
+ },
+ "tilt_in_equations": null,
+ "true_role": "unrelated",
+ "true_term": null,
+ "picked": "none",
+ "train_s": 179.3266282081604,
+ "version": "none",
+ "terms": 7,
+ "leaves": 0,
+ "splits": [],
+ "fuzzy_sets_width": null,
+ "equation": {
+  "cos": {
+   "cos*cos": -0.5707634146994163,
+   "cos*cos*cos": -1.3242138900222278,
+   "sin*sin*sin": 0.057953993237373574
+  },
+  "sin": {
+   "1": 0.49792970765333616,
+   "sin": -0.9343753472309191
+  },
+  "w": {
+   "1": -0.18255581394993195,
+   "sin*sin*w": -1.382985032814015
+  }
+ },
+ "block": "removal",
+ "args": {
+  "seed": 102,
+  "world": "pendulum",
+  "role": "unrelated",
+  "version": "qr"
+ },
+ "seconds": 205.16108393669128
+}

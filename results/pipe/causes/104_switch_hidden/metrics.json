@@ -1,0 +1,159 @@
+{
+ "links": [
+  {
+   "changed": "a",
+   "looked_at": "b",
+   "true": 0.0,
+   "true_link": false,
+   "equation": {
+    "size": 0.5229324698448181,
+    "link": true,
+    "error": 0.5229324698448181,
+    "slope": null
+   },
+   "neural": {
+    "size": 1.2429276704788208,
+    "link": true,
+    "error": 1.2429276704788208,
+    "slope": null
+   },
+   "regression_all": {
+    "size": 1.517722725868225,
+    "link": true,
+    "error": 1.517722725868225,
+    "slope": null
+   },
+   "regression_pair": {
+    "size": 0.6880910992622375,
+    "link": true,
+    "error": 0.6880910992622375,
+    "slope": null
+   }
+  },
+  {
+   "changed": "b",
+   "looked_at": "a",
+   "true": 0.0,
+   "true_link": false,
+   "equation": {
+    "size": 0.460186243057251,
+    "link": true,
+    "error": 0.460186243057251,
+    "slope": null
+   },
+   "neural": {
+    "size": 1.0564318895339966,
+    "link": true,
+    "error": 1.0564318895339966,
+    "slope": null
+   },
+   "regression_all": {
+    "size": 1.2308193445205688,
+    "link": true,
+    "error": 1.2308193445205688,
+    "slope": null
+   },
+   "regression_pair": {
+    "size": 0.6466518640518188,
+    "link": true,
+    "error": 0.6466518640518188,
+    "slope": null
+   }
+  }
+ ],
+ "direct": {
+  "true": {
+   "a->b": false,
+   "b->a": false
+  },
+  "equation_terms": {
+   "a->b": true,
+   "b->a": true
+  },
+  "jacobian": {
+   "a->b": true,
+   "b->a": true
+  },
+  "ig": {
+   "a->b": true,
+   "b->a": true
+  },
+  "shap": {
+   "a->b": true,
+   "b->a": true
+  },
+  "lime": {
+   "a->b": true,
+   "b->a": true
+  }
+ },
+ "importance": {
+  "jacobian": {
+   "a->b": 0.29608023166656494,
+   "b->a": 0.1808546930551529
+  },
+  "ig": {
+   "a->b": 0.2925259470939636,
+   "b->a": 0.15330563485622406
+  },
+  "shap": {
+   "a->b": 0.1241137832403183,
+   "b->a": 0.0698683112859726
+  },
+  "lime": {
+   "a->b": 0.1700015813112259,
+   "b->a": 0.126643568277359
+  }
+ },
+ "error": {
+  "equation": 0.659931093454361,
+  "neural": 0.3313106596469879
+ },
+ "read_r2": [
+  0.4827800989151001,
+  0.42194193601608276
+ ],
+ "correlation": [
+  [
+   1.0,
+   0.9177446961402893
+  ],
+  [
+   0.9177446961402893,
+   1.0
+  ]
+ ],
+ "picked": "none",
+ "train_s": 162.2168788909912,
+ "version": "none",
+ "terms": 13,
+ "leaves": 0,
+ "splits": [],
+ "fuzzy_sets_width": null,
+ "equation": {
+  "a": {
+   "1": 0.09796869982991215,
+   "u": 0.022325262009777063,
+   "a*b": 0.22041933774168174,
+   "a*a*a": -0.5030977300565068,
+   "a*b*b": 0.05179150502950282,
+   "b*b*b": -0.07910916020740805
+  },
+  "b": {
+   "1": 1.119017005839659,
+   "b": -2.768460957732708,
+   "u*b": -0.01383741604141586,
+   "b*b": 2.588268902582036,
+   "a*a*b": -0.3097361113062582,
+   "a*b*b": 0.37603194498632747,
+   "b*b*b": -0.9136240832316525
+  }
+ },
+ "block": "causes",
+ "args": {
+  "seed": 104,
+  "world": "switch",
+  "case": "hidden"
+ },
+ "seconds": 295.77378153800964
+}

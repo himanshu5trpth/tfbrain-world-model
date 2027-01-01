@@ -1,0 +1,64 @@
+{
+ "error": {
+  "same": {
+   "e1": 0.2622373104095459,
+   "e10": 0.18106797337532043,
+   "elast": 0.5607830882072449,
+   "mean": 0.28782176971435547
+  },
+  "held": {
+   "e1": 0.23827630281448364,
+   "e10": 0.2438054382801056,
+   "elast": 0.5442134737968445,
+   "mean": 0.3135989010334015
+  },
+  "mean": 0.3007103353738785
+ },
+ "recover_from_transformer": {
+  "line": 0.9629048109054565,
+  "feed_forward": 0.9958182573318481
+ },
+ "recover_from_named": {
+  "line": 0.18780159950256348,
+  "feed_forward": 0.3313419222831726
+ },
+ "recover_from_true_state": {
+  "line": 0.1869579553604126,
+  "feed_forward": 0.2649106979370117
+ },
+ "read_r2": {
+  "x": 0.9082919955253601,
+  "y": 0.9327314496040344
+ },
+ "tilt_in_equations": null,
+ "true_role": "matters",
+ "true_term": [
+  "x",
+  "x",
+  0.03
+ ],
+ "picked": "leaf",
+ "train_s": 250.48596954345703,
+ "version": "leaf",
+ "terms": 3,
+ "leaves": 296,
+ "splits": [],
+ "fuzzy_sets_width": 3.0,
+ "equation": {
+  "x": {
+   "leaf change of x": 0.9999999175104455
+  },
+  "y": {
+   "u": -0.0004626129093982295,
+   "leaf change of y": 0.9971569938805048
+  }
+ },
+ "block": "removal",
+ "args": {
+  "seed": 101,
+  "world": "lotka",
+  "role": "matters",
+  "version": "random"
+ },
+ "seconds": 277.25231766700745
+}

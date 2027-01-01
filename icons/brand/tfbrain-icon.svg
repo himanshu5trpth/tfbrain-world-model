@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  
+  <g transform="translate(256,256) scale(0.92) translate(-274,-266)">
+    
+    <g transform="translate(0, 8)" opacity="0.0">
+      <path d="M 86 166 L 268 166 C 278 166, 282 212, 282 269 C 282 326, 278 372, 268 372 L 86 372 Q 48 372, 48 334 L 48 204 Q 48 166, 86 166 Z" fill="#243040"/>
+      <g transform="translate(10, 0)">
+        <path d="M 260 176 C 278 134, 326 120, 356 144 C 380 116, 430 124, 442 166 C 472 178, 478 224, 458 256 C 478 288, 470 336, 438 352 C 428 388, 380 398, 354 378 C 326 396, 282 388, 260 362 Z" fill="#243040"/>
+      </g>
+    </g>
+
+    
+  <path d="M 250 166 L 274 140 Q 280 134, 287 138 L 298 145 L 272 172 Z" fill="#C46B65"/>
+  <path d="M 250 372 L 274 398 Q 280 404, 287 400 L 298 393 L 272 366 Z" fill="#B05B56"/>
+
+    <path d="M 248 166 L 272 166 C 292 166, 294 210, 294 269 C 294 328, 292 372, 272 372 L 248 372 Z" fill="#8F4745"/>
+
+    <g transform="translate(10, 0)">
+      <path d="M 260 176 C 278 134, 326 120, 356 144 C 380 116, 430 124, 442 166 C 472 178, 478 224, 458 256 C 478 288, 470 336, 438 352 C 428 388, 380 398, 354 378 C 326 396, 282 388, 260 362 Z" fill="#5FAEA0"/>
+    </g>
+
+    <path d="M 272 168 C 288 168, 294 214, 294 269 C 294 324, 288 370, 272 370 L 260 362 L 260 176 Z" fill="#1E423B" opacity="0.26"/>
+    <path d="M 86 166 L 268 166 C 278 166, 282 212, 282 269 C 282 326, 278 372, 268 372 L 86 372 Q 48 372, 48 334 L 48 204 Q 48 166, 86 166 Z" fill="#E3867F"/>
+    <path d="M 268 168 C 278 172, 282 215, 282 269 C 282 323, 278 366, 268 370" fill="none" stroke="#F8C8C3" stroke-width="4" stroke-linecap="round"/>
+
+    
+  <path d="M 294 182 L 222 182 L 210 176 L 136 176 L 120 192 L 88 192"
+        fill="none" stroke="#D2F7EC" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="294" cy="182" r="4.2" fill="#D2F7EC"/>
+  <circle cx="88" cy="192" r="5" fill="#D2F7EC"/>
+  <circle cx="136" cy="176" r="4" fill="#E3867F" stroke="#D2F7EC" stroke-width="2.5"/>
+
+  <path d="M 66 214 L 80 214 L 88 222 L 88 252 L 78 262 L 66 262"
+        fill="none" stroke="#D2F7EC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="66" cy="214" r="4.2" fill="#D2F7EC"/>
+  <circle cx="66" cy="262" r="4.2" fill="#D2F7EC"/>
+
+  <path d="M 68 288 L 84 288 L 92 296 L 92 320 L 78 334 L 68 334"
+        fill="none" stroke="#D2F7EC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="68" cy="288" r="4.2" fill="#D2F7EC"/>
+  <circle cx="68" cy="334" r="4.2" fill="#E3867F" stroke="#D2F7EC" stroke-width="2.5"/>
+
+  <path d="M 294 354 L 212 354 L 198 340 L 120 340 L 108 354 L 92 354"
+        fill="none" stroke="#D2F7EC" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="294" cy="354" r="4.2" fill="#D2F7EC"/>
+  <circle cx="92" cy="354" r="5" fill="#D2F7EC"/>
+  <path d="M 174 340 L 162 356 L 138 356"
+        fill="none" stroke="#D2F7EC" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="138" cy="356" r="4" fill="#E3867F" stroke="#D2F7EC" stroke-width="2.5"/>
+
+    <g transform="translate(10, 0)">
+      
+  <path d="M 256 196 L 280 196 C 302 196, 308 158, 332 156 C 349 154, 357 169, 349 180 C 343 188, 331 188, 327 180"
+        fill="none" stroke="#FFD4CE" stroke-width="4.8" stroke-linecap="round"/>
+  <circle cx="256" cy="196" r="4.2" fill="#FFD4CE"/>
+
+  <path d="M 278 206 C 306 206, 332 197, 358 178 C 378 164, 392 144, 412 151 C 428 157, 430 177, 416 187 C 406 194, 392 191, 389 181"
+        fill="none" stroke="#FFD4CE" stroke-width="4.8" stroke-linecap="round"/>
+
+  <path d="M 422 198 C 450 202, 456 232, 438 252 C 428 262, 413 261, 410 250"
+        fill="none" stroke="#FFD4CE" stroke-width="4.8" stroke-linecap="round"/>
+  <path d="M 438 256 C 458 272, 454 310, 428 322 C 414 328, 402 320, 404 309"
+        fill="none" stroke="#FFD4CE" stroke-width="4.8" stroke-linecap="round"/>
+
+  <path d="M 256 338 L 280 338 C 302 338, 308 366, 334 364 C 348 363, 356 352, 370 354 C 388 356, 398 370, 416 362 C 428 356, 430 342, 422 334"
+        fill="none" stroke="#FFD4CE" stroke-width="4.8" stroke-linecap="round"/>
+  <circle cx="256" cy="338" r="4.2" fill="#FFD4CE"/>
+
+    </g>
+
+    
+  <path d="M 488 206 C 498 222, 498 242, 488 254" fill="none" stroke="#5FAEA0" stroke-width="4.5" stroke-linecap="round" opacity="0.65"/>
+  <path d="M 488 274 C 498 290, 496 310, 484 324" fill="none" stroke="#5FAEA0" stroke-width="4.5" stroke-linecap="round" opacity="0.65"/>
+  <path d="M 502 228 C 509 244, 509 266, 501 282" fill="none" stroke="#5FAEA0" stroke-width="3.8" stroke-linecap="round" opacity="0.38"/>
+
+
+    <!-- Bespoke Futuristic Sci-Fi TFB -->
+    <g transform="translate(0, 4)" opacity="0.22">
+      
+  <!-- FUTURISTIC T: Chamfered wide top bar + micro cyber-slit + beveled vertical pillar -->
+  <path d="
+    M 108 214 L 184 214 L 184 226 L 174 236 L 98 236 L 98 224 Z
+  " fill="#1E293B"/>
+  <path d="
+    M 130 242 L 152 242 L 152 314 L 142 324 L 130 324 Z
+  " fill="#1E293B"/>
+
+  <!-- FUTURISTIC F: Precision vertical pillar + chamfered top arm + stenciled mid blade -->
+  <path d="
+    M 204 214 L 268 214 L 268 226 L 258 236 L 216 236 L 216 314 L 206 324 L 194 324 L 194 224 Z
+  " fill="#1E293B"/>
+  <path d="
+    M 223 259 L 262 259 L 252 279 L 223 279 Z
+  " fill="#1E293B"/>
+
+  <!-- FUTURISTIC B: Sci-fi chamfered spine + twin octagonal-beveled cyber bowls with crisp precision notch -->
+  <!-- Left spine -->
+  <path d="
+    M 288 214 L 310 214 L 310 324 L 288 324 Z
+  " fill="#1E293B"/>
+  <!-- Upper & lower chamfered futuristic bowls (45-deg sci-fi bevel corners, subtle 6px cyber-slit at top/mid/bottom) -->
+  <path d="
+    M 316 214
+    L 368 214
+    L 384 230
+    L 384 248
+    L 370 262
+    L 388 278
+    L 388 308
+    L 372 324
+    L 316 324
+    L 316 303
+    L 360 303
+    L 366 297
+    L 366 284
+    L 359 278
+    L 316 278
+    L 316 257
+    L 356 257
+    L 362 251
+    L 362 240
+    L 356 234
+    L 316 234
+    Z
+  " fill="#1E293B"/>
+
+    </g>
+    <g>
+      
+  <!-- FUTURISTIC T: Chamfered wide top bar + micro cyber-slit + beveled vertical pillar -->
+  <path d="
+    M 108 214 L 184 214 L 184 226 L 174 236 L 98 236 L 98 224 Z
+  " fill="#FFFFFF"/>
+  <path d="
+    M 130 242 L 152 242 L 152 314 L 142 324 L 130 324 Z
+  " fill="#FFFFFF"/>
+
+  <!-- FUTURISTIC F: Precision vertical pillar + chamfered top arm + stenciled mid blade -->
+  <path d="
+    M 204 214 L 268 214 L 268 226 L 258 236 L 216 236 L 216 314 L 206 324 L 194 324 L 194 224 Z
+  " fill="#FFFFFF"/>
+  <path d="
+    M 223 259 L 262 259 L 252 279 L 223 279 Z
+  " fill="#FFFFFF"/>
+
+  <!-- FUTURISTIC B: Sci-fi chamfered spine + twin octagonal-beveled cyber bowls with crisp precision notch -->
+  <!-- Left spine -->
+  <path d="
+    M 288 214 L 310 214 L 310 324 L 288 324 Z
+  " fill="#FFFFFF"/>
+  <!-- Upper & lower chamfered futuristic bowls (45-deg sci-fi bevel corners, subtle 6px cyber-slit at top/mid/bottom) -->
+  <path d="
+    M 316 214
+    L 368 214
+    L 384 230
+    L 384 248
+    L 370 262
+    L 388 278
+    L 388 308
+    L 372 324
+    L 316 324
+    L 316 303
+    L 360 303
+    L 366 297
+    L 366 284
+    L 359 278
+    L 316 278
+    L 316 257
+    L 356 257
+    L 362 251
+    L 362 240
+    L 356 234
+    L 316 234
+    Z
+  " fill="#FFFFFF"/>
+
+    </g>
+
+  </g>
+</svg>

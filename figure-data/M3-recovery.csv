@@ -1,0 +1,12 @@
+﻿Group,Tolerance percent,Correct,Expected
+Command,1,37,100
+Command,5,97,100
+Command,10,99,100
+Other,1,76,240
+Other,5,151,240
+Other,10,179,240
+Pendulum,5,10,10
+Lotka,5,39,40
+Lorenz,5,42,70
+Rössler,5,36,70
+SIR,5,24,50

@@ -1,0 +1,35 @@
+{
+ "train_s": 91.10229419998359,
+ "params": 157059,
+ "encode_ms": 1.9639999372884631,
+ "probe_r2": {
+  "cos": 0.9989919066429138,
+  "sin": 0.9990478157997131,
+  "w": 0.9971071481704712
+ },
+ "world": {
+  "f1": 1.0,
+  "recall": 1.0,
+  "precision": 1.0,
+  "extra": 0,
+  "sign": 1.0,
+  "coef_err": 0.3647468139727911
+ },
+ "imagine": {
+  "equation": {
+   "e1": 0.041187938302755356,
+   "e10": 0.10944115370512009,
+   "elast": 0.5937339663505554,
+   "mean": 0.29266926646232605
+  }
+ },
+ "block": "D_encoder",
+ "args": {
+  "world": "pendulum",
+  "seed": 2,
+  "kind": "transformer"
+ },
+ "seconds": 91.31645154953003,
+ "device": "NVIDIA GeForce RTX 5090",
+ "torch": "2.11.0+cu128"
+}

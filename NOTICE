@@ -1,0 +1,18 @@
+TFBrain
+Copyright 2026 Himanshu Tripathi
+
+The code is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Two datasets in this repository are not covered by that licence:
+
+data/fan.npz
+  Wind tunnel recordings of the Causal Chambers, dataset wt_intake_impulse_v1,
+  by Juan L. Gamella, Jonas Peters and Peter Buehlmann (arXiv 2404.11341).
+  Licence: Creative Commons Attribution 4.0 International (CC BY 4.0),
+  https://creativecommons.org/licenses/by/4.0/
+  The recordings were changed. The changes are listed in data/README.md.
+
+examples/soil/soil.csv
+  U.S. Climate Reference Network, NOAA National Centers for Environmental
+  Information. Work of the U.S. government, public domain.
+  Details are in examples/soil/README.md.

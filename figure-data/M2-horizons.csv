@@ -1,0 +1,67 @@
+﻿Step,Schedule,World,Ratio
+1,Ordinary commands,cartpole,0.8781001384353355
+1,Ordinary commands,lorenz,0.7346016774027209
+1,Ordinary commands,lotka,0.8413004442578813
+1,Ordinary commands,pendulum,0.9651879678315126
+1,Ordinary commands,rossler,0.9505294011269836
+1,Ordinary commands,sir,1.2045641701845555
+1,Ordinary commands,bumper,0.8580115353851937
+1,Ordinary commands,deadband,0.793157942207796
+1,Ordinary commands,friction,0.7515485902413822
+1,Ordinary commands,overflow,1.0638003783328982
+1,Ordinary commands,thermostat,1.108308072842547
+10,Ordinary commands,cartpole,0.9514340001446041
+10,Ordinary commands,lorenz,0.7641272493691432
+10,Ordinary commands,lotka,0.872076292756558
+10,Ordinary commands,pendulum,1.042751106776086
+10,Ordinary commands,rossler,1.050270230072792
+10,Ordinary commands,sir,1.276968367908164
+10,Ordinary commands,bumper,0.8266374273146062
+10,Ordinary commands,deadband,0.713879774830073
+10,Ordinary commands,friction,0.9063955285287887
+10,Ordinary commands,overflow,0.949514607475698
+10,Ordinary commands,thermostat,1.127890163236927
+50,Ordinary commands,cartpole,1.0255117763908341
+50,Ordinary commands,lorenz,0.9752124977032576
+50,Ordinary commands,lotka,0.28159900597690907
+50,Ordinary commands,pendulum,1.0459832952588655
+50,Ordinary commands,rossler,1.0969281954368597
+50,Ordinary commands,sir,1.6189575748580602
+50,Ordinary commands,bumper,0.48312898736792154
+50,Ordinary commands,deadband,0.6387912306178682
+50,Ordinary commands,friction,1.1322775658849737
+50,Ordinary commands,overflow,0.784394824696755
+50,Ordinary commands,thermostat,1.0886427457436467
+1,Held extreme commands,cartpole,0.8321134735642962
+1,Held extreme commands,lorenz,0.7267428409190362
+1,Held extreme commands,lotka,0.8229722709887584
+1,Held extreme commands,pendulum,0.9387740140917432
+1,Held extreme commands,rossler,0.948673363218742
+1,Held extreme commands,sir,1.2019197861010158
+1,Held extreme commands,bumper,0.8334929763651917
+1,Held extreme commands,deadband,0.7674795037184127
+1,Held extreme commands,friction,0.7262761146068301
+1,Held extreme commands,overflow,1.1170238818322467
+1,Held extreme commands,thermostat,1.1065638592763938
+10,Held extreme commands,cartpole,0.7306821823177738
+10,Held extreme commands,lorenz,0.5927643451816383
+10,Held extreme commands,lotka,0.5130181710868935
+10,Held extreme commands,pendulum,1.1139455277609451
+10,Held extreme commands,rossler,0.7438080188317228
+10,Held extreme commands,sir,0.8839576763060636
+10,Held extreme commands,bumper,0.41958789680716174
+10,Held extreme commands,deadband,0.3713919131448077
+10,Held extreme commands,friction,0.3218581085091182
+10,Held extreme commands,overflow,0.439636392976125
+10,Held extreme commands,thermostat,0.8309533816874475
+50,Held extreme commands,cartpole,0.880624530890512
+50,Held extreme commands,lorenz,0.728985118382133
+50,Held extreme commands,lotka,0.279090064943343
+50,Held extreme commands,pendulum,1.0806735773115255
+50,Held extreme commands,rossler,0.8608919293341303
+50,Held extreme commands,sir,1.4147406924640222
+50,Held extreme commands,bumper,0.35414726247268424
+50,Held extreme commands,deadband,0.339565381876495
+50,Held extreme commands,friction,0.7650045291035253
+50,Held extreme commands,overflow,0.27092516385421117
+50,Held extreme commands,thermostat,1.0863163457292369

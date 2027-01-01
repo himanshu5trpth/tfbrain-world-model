@@ -1,0 +1,62 @@
+{
+ "error": {
+  "same": {
+   "e1": 1.4412715435028076,
+   "e10": 1.1260604858398438,
+   "elast": 0.5851311683654785,
+   "mean": 0.8428303599357605
+  },
+  "held": {
+   "e1": 1.305199384689331,
+   "e10": 1.0313085317611694,
+   "elast": 0.5704646110534668,
+   "mean": 0.7896044850349426
+  },
+  "mean": 0.8162174224853516
+ },
+ "recover_from_transformer": {
+  "line": 0.08537524938583374,
+  "feed_forward": 0.8459407687187195
+ },
+ "recover_from_named": {
+  "line": 0.0005491971969604492,
+  "feed_forward": 0.0227508544921875
+ },
+ "recover_from_true_state": {
+  "line": 0.0004640817642211914,
+  "feed_forward": -0.0042417049407958984
+ },
+ "read_r2": {
+  "x": 0.05542236566543579,
+  "y": -0.8084275722503662
+ },
+ "tilt_in_equations": null,
+ "true_role": "unrelated",
+ "true_term": null,
+ "picked": "none",
+ "train_s": 184.09523105621338,
+ "version": "none",
+ "terms": 5,
+ "leaves": 0,
+ "splits": [],
+ "fuzzy_sets_width": null,
+ "equation": {
+  "x": {
+   "u": -0.004084231067735869,
+   "x*y*y": -0.019113167886584695
+  },
+  "y": {
+   "y": -0.014490142779090453,
+   "x*x*y": 0.089967751294977,
+   "y*y*y": -0.1671997731876347
+  }
+ },
+ "block": "removal",
+ "args": {
+  "seed": 100,
+  "world": "lotka",
+  "role": "unrelated",
+  "version": "both"
+ },
+ "seconds": 211.49254631996155
+}

@@ -1,0 +1,40 @@
+{
+ "train_s": 50.524475099984556,
+ "states": 3,
+ "candidate_terms": 13,
+ "world": {
+  "f1": 1.0,
+  "recall": 1.0,
+  "precision": 1.0,
+  "extra": 0,
+  "sign": 1.0,
+  "coef_err": 0.020533571640650415
+ },
+ "imagine": {
+  "equation": {
+   "e1": 0.023274246603250504,
+   "e10": 0.05546805262565613,
+   "elast": 0.4924226701259613,
+   "mean": 0.1978331357240677
+  }
+ },
+ "probe_r2": 0.9992280602455139,
+ "no_network": {
+  "f1": 1.0,
+  "recall": 1.0,
+  "precision": 1.0,
+  "extra": 0,
+  "sign": 1.0,
+  "coef_err": 0.005221589448322461,
+  "roll": 0.2724541425704956
+ },
+ "block": "F_datamap",
+ "args": {
+  "world": "pendulum",
+  "seed": 0,
+  "depth": 1
+ },
+ "seconds": 50.82640337944031,
+ "device": "NVIDIA GeForce RTX 5090",
+ "torch": "2.11.0+cu128"
+}

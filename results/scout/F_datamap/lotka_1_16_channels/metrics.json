@@ -1,0 +1,40 @@
+{
+ "train_s": 51.09440449997783,
+ "states": 2,
+ "candidate_terms": 9,
+ "world": {
+  "f1": 1.0,
+  "recall": 1.0,
+  "precision": 1.0,
+  "extra": 0,
+  "sign": 1.0,
+  "coef_err": 0.02589301413723403
+ },
+ "imagine": {
+  "equation": {
+   "e1": 0.06197980418801308,
+   "e10": 0.04017745330929756,
+   "elast": 0.04078032076358795,
+   "mean": 0.036937691271305084
+  }
+ },
+ "probe_r2": 0.9972728788852692,
+ "no_network": {
+  "f1": 0.6,
+  "recall": 0.6,
+  "precision": 0.6,
+  "extra": 2,
+  "sign": 1.0,
+  "coef_err": 0.4591574981446935,
+  "roll": 0.355438768863678
+ },
+ "block": "F_datamap",
+ "args": {
+  "world": "lotka",
+  "seed": 1,
+  "channels": 16
+ },
+ "seconds": 51.34079599380493,
+ "device": "NVIDIA GeForce RTX 5090",
+ "torch": "2.11.0+cu128"
+}
