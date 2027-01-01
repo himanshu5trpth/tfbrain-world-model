@@ -1,0 +1,165 @@
+Selection, 440 decisions {'stable': 78, 'return': 11, 'switch': 21} {('split', 'split'): 47, ('none', 'none'): 36, ('leaf', 'none'): 11, ('leaf', 'leaf'): 6, ('split', 'none'): 2, ('split', 'leaf'): 4, ('none', 'leaf'): 1, ('none', 'split'): 3} strictly worse score retained {'none': 140, 'split': 8}
+bumper ordinary/held equation, neural, wins 0.0200256 0.0334516 10 0.0394897 0.122864 10
+cartpole ordinary/held equation, neural, wins 0.268533 0.266629 5 0.380031 0.470833 10
+plan cartpole 81.1756 84.6631 2
+deadband ordinary/held equation, neural, wins 0.022418 0.0337338 10 0.0313891 0.105031 10
+friction ordinary/held equation, neural, wins 0.056459 0.0554145 4 0.0962853 0.152253 10
+lorenz ordinary/held equation, neural, wins 0.154457 0.166222 8 0.213696 0.306892 10
+plan lorenz 99.7299 99.687 6
+lotka ordinary/held equation, neural, wins 0.0156124 0.0275191 10 0.0232215 0.0581782 10
+plan lotka 99.6556 99.1494 10
+overflow ordinary/held equation, neural, wins 0.0186082 0.0201776 7 0.0286216 0.0761099 10
+pendulum ordinary/held equation, neural, wins 0.0525693 0.0503533 3 0.100538 0.0935535 5
+plan pendulum 100.376 100.349 6
+rossler ordinary/held equation, neural, wins 0.0926733 0.0896968 3 0.108983 0.141816 10
+plan rossler 99.8854 99.7006 8
+sir ordinary/held equation, neural, wins 0.0293765 0.0207938 1 0.0669032 0.0532106 4
+plan sir 90.0027 94.3259 5
+thermostat ordinary/held equation, neural, wins 0.191208 0.16733 1 0.0977544 0.0937896 5
+Seed wins ordinary, held, change 62 94 99
+Omit two min/max 27.157225602837155 45.69886746132003
+Ordinary/held arithmetic means 0.08381283242594112 0.08466562202030962 0.10790118676694957 0.1522300230508501
+contrast, reduction %, world wins, exact p, Holm7, Holm14
+held1 10.2081 8 0.0751953 0.150391 0.25
+held10 41.0603 10 0.00195312 0.0136719 0.0234375
+held50 36.8362 8 0.0371094 0.117188 0.185547
+held 37.6396 8 0.0146484 0.0732422 0.131836
+ordinary 9.2071 5 0.270508 0.270508 0.270508
+both 29.3064 8 0.0292969 0.117188 0.175781
+change 31.3158 10 0.00195312 0.0136719 0.0234375
+equation/sindy_small 54.4724 10 0.00195312 0.00976562 0.0234375
+equation/sindy 67.8283 11 0.000976562 0.00683594 0.0136719
+equation/network 9.20761 8 0.0859375 0.125 0.25
+equation/line 16.3233 8 0.0195312 0.078125 0.15625
+equation/fuzzy 12.5061 8 0.0234375 0.078125 0.164062
+equation/nearest 46.1679 11 0.000976562 0.00683594 0.0136719
+fuzzy/line 4.3628 5 0.0625 0.125 0.25
+substitution vs selected L1 alone 64.8837
+substitution vs selected L1 alone, triple products 53.1203
+substitution vs selected GA alone 91.2697
+substitution vs selected L1 + GA, no tree 44.8003
+substitution vs selected split tree, no fuzzy -3.09529
+substitution vs selected split tree + fuzzy -2.11925
+substitution vs selected leaf tree, no fuzzy 39.5143
+substitution vs selected leaf tree + fuzzy 39.11
+fixed library search 15.072409376358397 87
+command n, sign, 5%, median % main (100, 100, 97, 1.446170873561431)
+command n, sign, 5%, median % few_data (50, 47, 36, 2.033059277855309)
+command n, sign, 5%, median % single_frame (50, 50, 42, 1.5375305270542816)
+none (30, 30, 24, 2.0660663233390553)
+split (30, 30, 30, 1.3089975150810451)
+leaf (30, 30, 22, 1.8043777521794202)
+no fuzzy (30, 30, 30, 1.289779223512516)
+non-command {'expected': 240, 'signed': 219, 'within5': 151, 'within10': 179} extra 86 54
+at least 1 fits: reference, extra 24 54
+at least 5 fits: reference, extra 23 2
+at least 8 fits: reference, extra 20 0
+at least 9 fits: reference, extra 20 0
+at least 10 fits: reference, extra 19 0
+effects ('cause', 'fake') 180 [('equation', 0.029148804099370155, 177), ('neural', 0.06633131877622671, 163)]
+effects ('hidden',) 30 [('equation', 1.298124864945809, 1), ('neural', 1.8949648360411326, 0)]
+effects ('real',) 50 [('equation', 0.10224396428093314, 50), ('neural', 0.2878680607303977, 50)]
+false effects fake 15 [1, 7]
+false effects hidden 15 [15, 15]
+emps as it is seen neural Q other delta lower upper wins p 0.0305025 0.0237488 0.00675371 -0.00174441 0.0152518 1 0.125
+emps as it is seen gru Q other delta lower upper wins p 0.0305025 0.136855 -0.106353 -0.142283 -0.0704225 5 0.0625
+emps as it is seen lstm Q other delta lower upper wins p 0.0305025 0.0646956 -0.034193 -0.0559684 -0.0124177 5 0.0625
+emps as it is seen transformer Q other delta lower upper wins p 0.0305025 0.107305 -0.0768029 -0.0938688 -0.059737 5 0.0625
+emps as it is new neural Q other delta lower upper wins p 0.107312 0.0590436 0.0482683 0.036211 0.0603257 0 0.0625
+emps as it is new gru Q other delta lower upper wins p 0.107312 0.15562 -0.0483083 -0.0852779 -0.0113387 5 0.0625
+emps as it is new lstm Q other delta lower upper wins p 0.107312 0.075765 0.0315469 0.00773305 0.0553608 0 0.0625
+emps as it is new transformer Q other delta lower upper wins p 0.107312 0.171233 -0.063921 -0.0844339 -0.0434082 5 0.0625
+emps no gap seen neural Q other delta lower upper wins p 0.0274871 0.0258999 0.00158719 -0.00536622 0.0085406 2 0.625
+emps no gap seen gru Q other delta lower upper wins p 0.0274871 0.132121 -0.104634 -0.135256 -0.0740119 5 0.0625
+emps no gap seen lstm Q other delta lower upper wins p 0.0274871 0.0624447 -0.0349575 -0.0756885 0.00577344 5 0.0625
+emps no gap seen transformer Q other delta lower upper wins p 0.0274871 0.10077 -0.0732825 -0.0917889 -0.0547761 5 0.0625
+emps no gap new neural Q other delta lower upper wins p 0.0384525 0.0316341 0.00681837 0.00203097 0.0116058 0 0.0625
+emps no gap new gru Q other delta lower upper wins p 0.0384525 0.131134 -0.0926817 -0.110422 -0.0749413 5 0.0625
+emps no gap new lstm Q other delta lower upper wins p 0.0384525 0.0616197 -0.0231672 -0.0450313 -0.00130308 5 0.0625
+emps no gap new transformer Q other delta lower upper wins p 0.0384525 0.112312 -0.0738593 -0.0856892 -0.0620293 5 0.0625
+emps state visible seen neural Q other delta lower upper wins p 0.0270567 0.0199892 0.00706757 -0.0014611 0.0155963 0 0.0625
+emps state visible seen gru Q other delta lower upper wins p 0.0270567 0.0113515 0.0157053 0.00620139 0.0252092 0 0.0625
+emps state visible seen lstm Q other delta lower upper wins p 0.0270567 0.010349 0.0167077 0.00675711 0.0266584 0 0.0625
+emps state visible seen transformer Q other delta lower upper wins p 0.0270567 0.0101858 0.0168709 0.00534957 0.0283923 0 0.0625
+emps state visible new neural Q other delta lower upper wins p 0.129925 0.0537579 0.0761671 0.0309704 0.121364 0 0.0625
+emps state visible new gru Q other delta lower upper wins p 0.129925 0.0208602 0.109065 0.0662759 0.151854 0 0.0625
+emps state visible new lstm Q other delta lower upper wins p 0.129925 0.0218834 0.108042 0.0638833 0.1522 0 0.0625
+emps state visible new transformer Q other delta lower upper wins p 0.129925 0.0250642 0.104861 0.0545585 0.155163 0 0.0625
+fan as it is seen neural Q other delta lower upper wins p 0.11292 0.0812182 0.0317018 0.00850178 0.0549018 1 0.125
+fan as it is seen gru Q other delta lower upper wins p 0.11292 0.245893 -0.132973 -0.14697 -0.118976 5 0.0625
+fan as it is seen lstm Q other delta lower upper wins p 0.11292 0.184478 -0.0715575 -0.0912867 -0.0518284 5 0.0625
+fan as it is seen transformer Q other delta lower upper wins p 0.11292 0.195226 -0.0823059 -0.108368 -0.0562439 5 0.0625
+fan as it is new neural Q other delta lower upper wins p 0.681351 0.628017 0.0533337 0.0125763 0.0940911 0 0.0625
+fan as it is new gru Q other delta lower upper wins p 0.681351 0.789657 -0.108306 -0.1686 -0.0480132 5 0.0625
+fan as it is new lstm Q other delta lower upper wins p 0.681351 0.729353 -0.048002 -0.0978874 0.00188339 4 0.125
+fan as it is new transformer Q other delta lower upper wins p 0.681351 0.664675 0.0166754 -0.0471484 0.0804992 3 0.5625
+fan no gap seen neural Q other delta lower upper wins p 0.0970954 0.085623 0.0114724 0.00168057 0.0212642 0 0.0625
+fan no gap seen gru Q other delta lower upper wins p 0.0970954 0.283438 -0.186343 -0.217923 -0.154762 5 0.0625
+fan no gap seen lstm Q other delta lower upper wins p 0.0970954 0.201339 -0.104244 -0.124795 -0.0836921 5 0.0625
+fan no gap seen transformer Q other delta lower upper wins p 0.0970954 0.237494 -0.140398 -0.171154 -0.109643 5 0.0625
+fan no gap new neural Q other delta lower upper wins p 0.0835438 0.0779586 0.00558524 0.000961767 0.0102087 1 0.125
+fan no gap new gru Q other delta lower upper wins p 0.0835438 0.267778 -0.184234 -0.213941 -0.154527 5 0.0625
+fan no gap new lstm Q other delta lower upper wins p 0.0835438 0.190392 -0.106849 -0.133974 -0.0797233 5 0.0625
+fan no gap new transformer Q other delta lower upper wins p 0.0835438 0.211397 -0.127854 -0.142523 -0.113184 5 0.0625
+fan state visible seen neural Q other delta lower upper wins p 0.0850419 0.0662771 0.0187647 0.00178466 0.0357448 0 0.0625
+fan state visible seen gru Q other delta lower upper wins p 0.0850419 0.200651 -0.115609 -0.139383 -0.0918358 5 0.0625
+fan state visible seen lstm Q other delta lower upper wins p 0.0850419 0.176226 -0.0911838 -0.108834 -0.0735341 5 0.0625
+fan state visible seen transformer Q other delta lower upper wins p 0.0850419 0.152436 -0.0673945 -0.0932367 -0.0415523 5 0.0625
+fan state visible new neural Q other delta lower upper wins p 0.450417 0.46438 -0.0139628 -0.286437 0.258511 3 1
+fan state visible new gru Q other delta lower upper wins p 0.450417 0.292527 0.15789 -0.0505053 0.366285 0 0.0625
+fan state visible new lstm Q other delta lower upper wins p 0.450417 0.379465 0.0709523 -0.102842 0.244746 1 0.375
+fan state visible new transformer Q other delta lower upper wins p 0.450417 0.201013 0.249403 0.072868 0.425939 0 0.0625
+silverbox as it is seen neural Q other delta lower upper wins p 0.0390371 0.0389057 0.000131451 -0.00343615 0.00369905 3 1
+silverbox as it is seen gru Q other delta lower upper wins p 0.0390371 0.0151028 0.0239343 0.0215161 0.0263524 0 0.0625
+silverbox as it is seen lstm Q other delta lower upper wins p 0.0390371 0.01581 0.0232271 0.0202759 0.0261783 0 0.0625
+silverbox as it is seen transformer Q other delta lower upper wins p 0.0390371 0.087058 -0.0480209 -0.0933579 -0.00268382 5 0.0625
+silverbox as it is new neural Q other delta lower upper wins p 0.0730335 0.132557 -0.0595237 -0.0777569 -0.0412906 5 0.0625
+silverbox as it is new gru Q other delta lower upper wins p 0.0730335 0.0473647 0.0256687 0.0198978 0.0314396 0 0.0625
+silverbox as it is new lstm Q other delta lower upper wins p 0.0730335 0.0565093 0.0165242 0.00988412 0.0231642 0 0.0625
+silverbox as it is new transformer Q other delta lower upper wins p 0.0730335 0.161086 -0.0880527 -0.162012 -0.0140935 5 0.0625
+silverbox no gap seen neural Q other delta lower upper wins p 0.0469435 0.0584348 -0.0114913 -0.0256709 0.00268835 5 0.0625
+silverbox no gap seen gru Q other delta lower upper wins p 0.0469435 0.0187375 0.028206 0.0230925 0.0333196 0 0.0625
+silverbox no gap seen lstm Q other delta lower upper wins p 0.0469435 0.0186141 0.0283294 0.0244846 0.0321742 0 0.0625
+silverbox no gap seen transformer Q other delta lower upper wins p 0.0469435 0.0790653 -0.0321218 -0.037648 -0.0265956 5 0.0625
+silverbox no gap new neural Q other delta lower upper wins p 0.100983 0.194756 -0.0937725 -0.127791 -0.0597539 5 0.0625
+silverbox no gap new gru Q other delta lower upper wins p 0.100983 0.066232 0.0347514 0.0195299 0.0499729 0 0.0625
+silverbox no gap new lstm Q other delta lower upper wins p 0.100983 0.076511 0.0244723 0.0111117 0.0378329 0 0.0625
+silverbox no gap new transformer Q other delta lower upper wins p 0.100983 0.169426 -0.0684423 -0.087541 -0.0493436 5 0.0625
+silverbox state visible seen neural Q other delta lower upper wins p 0.0728962 0.0389406 0.0339556 0.0275096 0.0404016 0 0.0625
+silverbox state visible seen gru Q other delta lower upper wins p 0.0728962 0.0188716 0.0540245 0.0390133 0.0690358 0 0.0625
+silverbox state visible seen lstm Q other delta lower upper wins p 0.0728962 0.0200421 0.0528541 0.0497334 0.0559748 0 0.0625
+silverbox state visible seen transformer Q other delta lower upper wins p 0.0728962 0.0180482 0.054848 0.0510662 0.0586299 0 0.0625
+silverbox state visible new neural Q other delta lower upper wins p 0.112364 0.129198 -0.0168338 -0.0392501 0.00558254 4 0.125
+silverbox state visible new gru Q other delta lower upper wins p 0.112364 0.0422181 0.0701457 0.0561001 0.0841912 0 0.0625
+silverbox state visible new lstm Q other delta lower upper wins p 0.112364 0.0522182 0.0601456 0.0552939 0.0649972 0 0.0625
+silverbox state visible new transformer Q other delta lower upper wins p 0.112364 0.0650704 0.0472934 0.033677 0.0609097 0 0.0625
+after Counter({(None,): 30}) training time 110.04318952560425
+joint Counter({(0.525, 0.775, None): 30}) training time 158.88337814807892
+early Counter({(0.15, 0.4, 0.7125, None): 30}) training time 169.51438212394714
+joint after score 19.5405 10 29 []
+joint after error 21.73722 9 28 ['sir']
+per world [('bumper', 0.4214), ('cartpole', 0.9834), ('deadband', 0.5041), ('friction', 0.6286), ('lorenz', 0.9351), ('lotka', 0.9911), ('overflow', 0.6992), ('pendulum', 0.9633), ('sir', 1.1766), ('thermostat', 0.894)]
+joint after same 27.72132 9 27 ['sir']
+joint after held 17.89403 9 26 ['sir']
+early after score 31.15283 8 27 ['lotka', 'sir']
+early after error 43.58388 9 28 ['sir']
+per world [('bumper', 0.259), ('cartpole', 0.9345), ('deadband', 0.3106), ('friction', 0.4851), ('lorenz', 0.8689), ('lotka', 0.9929), ('overflow', 0.2091), ('pendulum', 0.9459), ('sir', 1.3872), ('thermostat', 0.3785)]
+early after same 48.11702 9 27 ['sir']
+early after held 41.29176 9 28 ['sir']
+early joint score 14.43252 8 21 ['lotka', 'sir']
+early joint error 27.91449 8 23 ['lotka', 'sir']
+early joint same 28.21815 8 23 ['lotka', 'sir']
+early joint held 28.49699 8 24 ['lotka', 'sir']
+Lotka gain min mean max 0.7434214623759479 0.7521483001711698 0.7587518543444296
+Lotka balances n, ranges 8 [(1.1578664486874022, 1.1775111643574883), (0.34812114884907697, 0.3613716870310542)]
+CartPole shortfall range 2.046216772428485 4.222980300614776
+Overflow average ratio and max deviation of zero 0.9672955176201824 0.012544370484192324
+Remaining 47 steps 37.93148864935547
+e1 same {'bumper': 0.858, 'cartpole': 0.8781, 'deadband': 0.7932, 'friction': 0.7515, 'lorenz': 0.7346, 'lotka': 0.8413, 'overflow': 1.0638, 'pendulum': 0.9652, 'rossler': 0.9505, 'sir': 1.2046, 'thermostat': 1.1083}
+e1 held {'bumper': 0.8335, 'cartpole': 0.8321, 'deadband': 0.7675, 'friction': 0.7263, 'lorenz': 0.7267, 'lotka': 0.823, 'overflow': 1.117, 'pendulum': 0.9388, 'rossler': 0.9487, 'sir': 1.2019, 'thermostat': 1.1066}
+e10 same {'bumper': 0.8266, 'cartpole': 0.9514, 'deadband': 0.7139, 'friction': 0.9064, 'lorenz': 0.7641, 'lotka': 0.8721, 'overflow': 0.9495, 'pendulum': 1.0428, 'rossler': 1.0503, 'sir': 1.277, 'thermostat': 1.1279}
+e10 held {'bumper': 0.4196, 'cartpole': 0.7307, 'deadband': 0.3714, 'friction': 0.3219, 'lorenz': 0.5928, 'lotka': 0.513, 'overflow': 0.4396, 'pendulum': 1.1139, 'rossler': 0.7438, 'sir': 0.884, 'thermostat': 0.831}
+elast same {'bumper': 0.4831, 'cartpole': 1.0255, 'deadband': 0.6388, 'friction': 1.1323, 'lorenz': 0.9752, 'lotka': 0.2816, 'overflow': 0.7844, 'pendulum': 1.046, 'rossler': 1.0969, 'sir': 1.619, 'thermostat': 1.0886}
+elast held {'bumper': 0.3541, 'cartpole': 0.8806, 'deadband': 0.3396, 'friction': 0.765, 'lorenz': 0.729, 'lotka': 0.2791, 'overflow': 0.2709, 'pendulum': 1.0807, 'rossler': 0.8609, 'sir': 1.4147, 'thermostat': 1.0863}
+15 percent equation 180
+15 percent neural 180
